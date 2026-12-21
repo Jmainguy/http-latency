@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/Jmainguy/http-latency/compare/v1.0.2...v1.0.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* **release:** publish signed images to Zot after legacy registry retirement ([9be4364](https://github.com/Jmainguy/http-latency/commit/9be436495d6f552a5ad74e8d55111955b2643633))
+
 ## [1.0.2](https://github.com/Jmainguy/http-latency/compare/v1.0.1...v1.0.2) (2026-12-21)
 
 
