@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2](https://github.com/Jmainguy/http-latency/compare/v1.0.1...v1.0.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([eccb4f2](https://github.com/Jmainguy/http-latency/commit/eccb4f2c02313e25e98f6e50bf5a51328a2e58d0))
+
 ## [1.0.1](https://github.com/Jmainguy/http-latency/compare/v1.0.0...v1.0.1) (2026-03-30)
 
 
